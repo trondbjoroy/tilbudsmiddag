@@ -311,7 +311,7 @@ await writeFile(
         try {
           const body = Object.fromEntries(new FormData(form));
           body.elapsed = Date.now() - loadedAt;
-          const res = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+          const res = await fetch('/api/contact/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
           const out = await res.json().catch(() => ({}));
           if (!res.ok) throw new Error(out.error || 'Noe gikk galt.');
           form.reset();
