@@ -128,7 +128,7 @@ ${body}
   <footer class="site-foot">
     <div class="wrap foot-row">
       <p><strong>tilbudsmiddag.no</strong> – middager fra ukens tilbudsaviser.</p>
-      <nav aria-label="Bunnmeny"><a href="/">Ukens middager</a> · <a href="/oppskrifter/">Alle oppskrifter</a> · <a href="/middagstilbud/">Middagstilbud</a> · <a href="/billig-middag/">Billig middag</a> · <a href="/middagstips/">Middagstips</a> · <a href="/bildekreditering/">Bildekreditering</a></nav>
+      <nav aria-label="Bunnmeny"><a href="/">Ukens middager</a> · <a href="/oppskrifter/">Alle oppskrifter</a> · <a href="/middagstilbud/">Middagstilbud</a> · <a href="/billig-middag/">Billig middag</a> · <a href="/middagstips/">Middagstips</a> · <a href="/bildekreditering/">Bildekreditering</a> · <a href="/annonsering/">Annonsering</a></nav>
     </div>
   </footer>
 </body>
@@ -265,6 +265,66 @@ await writeFile(
     body: `${crumbs([['Forside', '/'], ['Bildekreditering']])}
     <section class="intro"><h1>Bildekreditering</h1><p class="lead">Bildene fra Pexels er illustrasjonsfoto og viser ikke nødvendigvis akkurat vår oppskrift. KI-genererte bilder er laget med Qwen-Image. Takk til fotografene.</p></section>
     <ul class="credits">${RECIPES.filter(img).map((r) => `<li><a href="${url(r)}">${esc(r.name)}</a> – ${creditHtml(slugify(r.name)) || 'Tilbudsmiddag'}</li>`).join('')}</ul>`,
+  }),
+);
+
+// Side for annonsører. Skjemaet sender til /api/contact. Mottakeren står bare i Vercel-innstillingene.
+await mkdir(new URL('annonsering/', ROOT), { recursive: true });
+await writeFile(
+  new URL('annonsering/index.html', ROOT),
+  page({
+    title: 'Annonsering og samarbeid | Tilbudsmiddag',
+    description: 'Vil du annonsere eller samarbeide med tilbudsmiddag.no? Send oss en melding.',
+    path: '/annonsering/',
+    body: `${crumbs([['Forside', '/'], ['Annonsering']])}
+    <section class="intro"><h1>Annonsering og samarbeid</h1><p class="lead">Tilbudsmiddag.no hjelper folk å planlegge ukens middager ut fra tilbudene i dagligvarebutikkene. Vil du annonsere eller samarbeide med oss? Send en melding, så svarer vi så snart vi kan.</p></section>
+    <form class="contact-form" id="contact-form" novalidate>
+      <div class="cf-row">
+        <div class="cf-field"><label for="cf-name">Navn</label><input id="cf-name" name="name" autocomplete="name" required maxlength="100"></div>
+        <div class="cf-field"><label for="cf-company">Firma <span class="muted">(valgfritt)</span></label><input id="cf-company" name="company" autocomplete="organization" maxlength="100"></div>
+      </div>
+      <div class="cf-row">
+        <div class="cf-field"><label for="cf-email">E-post</label><input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
+        <div class="cf-field"><label for="cf-phone">Telefon <span class="muted">(valgfritt)</span></label><input id="cf-phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div>
+      </div>
+      <div class="cf-field"><label for="cf-topic">Hva gjelder det?</label><select id="cf-topic" name="topic"><option>Annonsering</option><option>Samarbeid</option><option>Annet</option></select></div>
+      <div class="cf-field"><label for="cf-message">Melding</label><textarea id="cf-message" name="message" required maxlength="4000" rows="6" placeholder="Fortell kort hva du vil annonsere, og når."></textarea></div>
+      <div class="cf-hp" aria-hidden="true"><label for="cf-website">Ikke fyll ut dette feltet</label><input id="cf-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <p class="cf-status" id="cf-status" role="status"></p>
+      <button class="btn" type="submit" id="cf-send">Send melding</button>
+    </form>
+    <script>
+      const form = document.getElementById('contact-form');
+      const status = document.getElementById('cf-status');
+      const send = document.getElementById('cf-send');
+      const loadedAt = Date.now();
+      const show = (cls, text) => { status.className = 'cf-status ' + cls; status.textContent = text; };
+      form.addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        if (!form.checkValidity()) {
+          show('err', 'Fyll ut navn, en gyldig e-postadresse og en melding.');
+          form.querySelector(':invalid')?.focus();
+          return;
+        }
+        send.disabled = true;
+        send.textContent = 'Sender …';
+        try {
+          const body = Object.fromEntries(new FormData(form));
+          body.elapsed = Date.now() - loadedAt;
+          const res = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+          const out = await res.json().catch(() => ({}));
+          if (!res.ok) throw new Error(out.error || 'Noe gikk galt.');
+          form.reset();
+          show('ok', 'Takk! Meldingen er sendt. Vi svarer så snart vi kan.');
+          window.posthog?.capture('contact_sent', { topic: body.topic });
+        } catch (err) {
+          show('err', err.message + ' Prøv igjen senere.');
+        } finally {
+          send.disabled = false;
+          send.textContent = 'Send melding';
+        }
+      });
+    </script>`,
   }),
 );
 

@@ -263,6 +263,22 @@ a.chip { text-decoration: none; }
 .tips ul { padding-left: 20px; display: grid; gap: 8px; max-width: 75ch; }
 .fine-note { font-size: 0.85rem; margin-top: 12px; }
 
+/* Kontaktskjema (/annonsering/) */
+.contact-form { display: grid; gap: 14px; max-width: 680px; margin: 8px 0 44px; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 560px) { .cf-row { grid-template-columns: 1fr; } }
+.cf-field { display: grid; gap: 5px; }
+.cf-field label { font-weight: 600; font-size: 0.92rem; }
+.cf-field input, .cf-field select, .cf-field textarea { width: 100%; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: var(--radius); font: inherit; background: var(--bg); color: var(--ink); }
+.cf-field input:focus, .cf-field select:focus, .cf-field textarea:focus { border-color: var(--ink); }
+.cf-field textarea { resize: vertical; }
+.cf-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.contact-form .btn { justify-self: start; }
+.contact-form .btn:disabled { opacity: 0.6; cursor: wait; }
+.cf-status { margin: 0; padding: 10px 12px; border-radius: var(--radius); display: none; }
+.cf-status.ok { display: block; background: var(--save-bg); color: var(--save); }
+.cf-status.err { display: block; background: #fbe4df; color: #8f2512; }
+
 /* Bunn */
 .site-foot { border-top: 1px solid var(--line); background: var(--surface); padding: 22px 0; font-size: 0.9rem; }
 .foot-row { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
