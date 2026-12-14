@@ -84,4 +84,12 @@ export const PROMPTS = {
   'sei-tomat-paprika': 'Baked white pollock fillets on roasted red bell pepper, tomato and onion in an ovenproof dish, lemon wedges, white rice on the side.',
   'fylt-paprika': 'Oven baked bell pepper halves stuffed with ground pork, rice and tomato, topped with melted golden cheese, green salad beside.',
   'linsebolognese': 'Spaghetti with thick red lentil bolognese sauce with tomato and grated carrot in a bowl.',
+  'ribbe': 'Norwegian Christmas pork rib with golden crispy crackling cut in squares, boiled potatoes, sauerkraut, red cabbage, brown gravy and lingonberry jam on a plate.',
+  'pinnekjott': 'Norwegian pinnekjøtt, steamed salted and cured lamb ribs, with bright orange mashed rutabaga and boiled potatoes on a plate.',
+  'kalkunbryst': 'Slices of roast turkey breast with cream gravy, boiled potatoes, pan fried halved brussels sprouts and lingonberries on a plate.',
+  'medisterkaker-rodkal': 'Browned Norwegian pork patties in brown gravy with sweet braised red cabbage and boiled potatoes on a plate.',
+  'lutefisk': 'Norwegian lutefisk, translucent white cod pieces, with crispy diced bacon, mashed green peas and small boiled almond potatoes on a plate.',
+  'kveite-sandefjordsmor': 'Pan fried halibut steak with creamy butter sauce sprinkled with chives, small boiled potatoes and carrots on a plate.',
+  'svinefilet-kalrot': 'Sliced roast pork tenderloin on oven roasted rutabaga, carrot, potato cubes and red onion wedges with thyme on a baking tray.',
+  'orret-ovn-brokkoli': 'Oven baked pink trout fillet with lemon slices, melted lemon dill butter, boiled potatoes and green broccoli florets on a plate.',
 };

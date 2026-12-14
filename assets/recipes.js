@@ -421,4 +421,44 @@ export const RECIPES = [
     ing: [['linser', 2, 'dl', 'eller 2 bokser kokte linser'], ['pasta', 400, 'g', 'spaghetti'], ['hakkedetomater', 2, 'bokser'], ['lok', 1, 'stk'], ['gulrot', 2, 'stk'], ['hvitlok', 2, 'fedd'], ['tomatpure', 2, 'ss'], ['buljong', 1, 'terning', 'grønnsaksbuljong'], ['vann', 3, 'dl'], ['olivenolje', 2, 'ss'], ['krydder', 1, 'ts', 'oregano'], ['salt', null, ''], ['pepper', null, '']],
     steps: ['Hakk løk og hvitløk. Riv gulrøttene.', 'Stek løk, hvitløk og gulrot i olje i 5 minutter.', 'Rør inn tomatpuré, linser, tomater, vann, buljong og oregano.', 'Småkok i 20 minutter, til linsene er møre. Smak til med salt og pepper.', 'Kok pastaen og server med sausen.'],
   },
+  {
+    id: 'ribbe', name: 'Ribbe med surkål, rødkål og poteter', cat: 'svin', time: 210, tags: ['helg'],
+    ing: [['ribbe', 2, 'kg', 'tynnribbe med svor'], ['poteter', 1.2, 'kg'], ['surkal', 450, 'g'], ['rodkal', 450, 'g'], ['tyttebaer', 1, 'dl', 'til servering'], ['vann', 3, 'dl'], ['mel', 3, 'ss', 'til sausen'], ['salt', 1, 'ss'], ['pepper', 1, 'ts']],
+    steps: ['Gni ribba godt med salt og pepper. La den stå kaldt over natten.', 'Sett ovnen på 230 °C. Legg ribba i en langpanne med svoren opp, og hell i vannet.', 'Dekk med folie og stek i 45 minutter.', 'Ta av folien og skru ned til 200 °C. Stek i cirka 1,5 time. Skru opp til 250 °C de siste 10–15 minuttene, til svoren er sprø.', 'Kok potetene. Varm surkål og rødkål i hver sin kjele.', 'Sil kraften fra langpanna og skum av fettet. Jevn den med mel rørt ut i litt vann, og kok sausen i 5 minutter. Server med tyttebær.'],
+  },
+  {
+    id: 'pinnekjott', name: 'Pinnekjøtt med kålrotstappe', cat: 'lam', time: 210, tags: ['helg', 'glutenfri'],
+    ing: [['pinnekjott', 2, 'kg'], ['kalrot', 1, 'kg'], ['gulrot', 2, 'stk'], ['poteter', 1, 'kg'], ['smor', 2, 'ss'], ['melk', 1, 'dl'], ['vann', null, '', 'til damping'], ['krydder', null, '', 'muskat'], ['pepper', null, '']],
+    steps: ['Legg kjøttet i kaldt vann i cirka 30 timer. Bytt vannet et par ganger.', 'Legg bjørkepinner eller en rist i bunnen av en stor kjele. Hell i vann til like under pinnene.', 'Legg kjøttet oppå og legg på lokk. Damp i cirka 3 timer, og fyll på vann underveis.', 'Skrell kålrot og gulrøtter. Del dem i biter og kok i 20–25 minutter, til de er møre.', 'Mos grønnsakene med smør og melk. Smak til med muskat og pepper.', 'Kok potetene. Server kjøttet med kålrotstappe, poteter og kraften fra kjelen.'],
+  },
+  {
+    id: 'kalkunbryst', name: 'Kalkunbryst med rosenkål og tyttebær', cat: 'kylling', time: 120, tags: ['helg'],
+    ing: [['kalkunbryst', 1.5, 'kg'], ['poteter', 1, 'kg'], ['rosenkal', 400, 'g'], ['tyttebaer', 1, 'dl'], ['flote', 3, 'dl', 'til sausen'], ['buljong', 1, 'terning', 'kyllingbuljong'], ['vann', 2, 'dl'], ['mel', 2, 'ss'], ['smor', 3, 'ss'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Tin kalkunbrystet i kjøleskapet i et døgn. Sett ovnen på 160 °C.', 'Gni kjøttet med 2 ss smør, salt og pepper. Legg det i en ildfast form og hell i vannet.', 'Stek i cirka 1,5 time, til kjernetemperaturen er 70 °C. La kjøttet hvile under folie i 15 minutter.', 'Kok potetene. Del rosenkålen i to og stek den i resten av smøret i 5–6 minutter.', 'Sil kraften fra formen over i en kjele. Rør inn fløte og buljong, jevn med mel rørt ut i litt vann og kok i 5 minutter.', 'Skjær kjøttet i skiver. Server med saus, poteter, rosenkål og tyttebær.'],
+  },
+  {
+    id: 'medisterkaker-rodkal', name: 'Medisterkaker med rødkål og poteter', cat: 'svin', time: 35, tags: ['barn'],
+    ing: [['medisterkaker', 800, 'g'], ['rodkal', 450, 'g'], ['poteter', 1, 'kg'], ['smor', 1, 'ss'], ['mel', 2, 'ss'], ['buljong', 1, 'terning'], ['vann', 4, 'dl'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Kok potetene.', 'Stek medisterkakene i smør på middels varme i 8–10 minutter. Snu dem underveis.', 'Ta kakene ut av panna. Strø mel i stekefettet og rør til det blir brunt.', 'Spe med vann og buljong. Kok sausen i 5 minutter og smak til med salt og pepper.', 'Legg kakene tilbake i sausen. Varm rødkålen og server alt sammen.'],
+  },
+  {
+    id: 'lutefisk', name: 'Lutefisk med bacon, ertestuing og mandelpoteter', cat: 'fisk', time: 60, tags: [],
+    ing: [['lutefisk', 1.6, 'kg'], ['mandelpoteter', 1, 'kg'], ['bacon', 250, 'g', 'i terninger'], ['erter', 400, 'g', 'frosne'], ['smor', 2, 'ss'], ['salt', 1, 'ss'], ['pepper', null, '']],
+    steps: ['Sett ovnen på 200 °C.', 'Legg fisken i en ildfast form med skinnsiden ned. Strø over salt og dekk formen med folie.', 'Stek i 40–50 minutter, til fisken er gjennomvarm.', 'Kok potetene med skallet.', 'Stek baconet sprøtt i en panne.', 'Kok ertene i 3 minutter. Mos dem grovt med smør og smak til med salt og pepper. Server alt sammen.'],
+  },
+  {
+    id: 'kveite-sandefjordsmor', name: 'Stekt kveite med sandefjordsmør og mandelpoteter', cat: 'fisk', time: 30, tags: ['glutenfri'],
+    ing: [['kveite', 700, 'g', 'i skiver'], ['mandelpoteter', 1, 'kg'], ['gulrot', 4, 'stk'], ['flote', 2, 'dl'], ['smor', 150, 'g'], ['sitron', 0.5, 'stk'], ['krydder', null, '', 'hakket gressløk'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Kok poteter og gulrøtter.', 'Krydre fiskeskivene med salt og pepper.', 'Stek fisken i litt av smøret på middels varme, 4–5 minutter på hver side.', 'Kok opp fløten og la den koke inn til halvparten.', 'Skru ned varmen. Pisk inn resten av smøret i terninger, litt om gangen. Sausen må ikke koke.', 'Smak til med sitron, salt og gressløk. Server fisken med sausen, poteter og gulrøtter.'],
+  },
+  {
+    id: 'svinefilet-kalrot', name: 'Ovnsbakt svinefilet med kålrot og gulrot', cat: 'svin', time: 50, tags: ['glutenfri', 'laktosefri'],
+    ing: [['svinefilet', 600, 'g'], ['kalrot', 500, 'g'], ['gulrot', 4, 'stk'], ['poteter', 600, 'g'], ['rodlok', 2, 'stk'], ['olivenolje', 3, 'ss'], ['krydder', 1, 'ts', 'timian'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Sett ovnen på 220 °C.', 'Skjær kålrot, gulrøtter og poteter i terninger. Del løken i båter.', 'Vend grønnsakene i olje, timian og salt. Stek dem i en langpanne i 20 minutter.', 'Brun kjøttet raskt i en varm panne. Krydre med salt og pepper.', 'Legg kjøttet oppå grønnsakene og stek i 15–20 minutter, til kjernetemperaturen er 65 °C.', 'La kjøttet hvile i 5 minutter. Skjær det i skiver og server med grønnsakene.'],
+  },
+  {
+    id: 'orret-ovn-brokkoli', name: 'Ovnsbakt ørret med brokkoli og sitronsmør', cat: 'fisk', time: 30, tags: ['barn', 'glutenfri'],
+    ing: [['orret', 600, 'g'], ['poteter', 800, 'g'], ['brokkoli', 400, 'g'], ['sitron', 1, 'stk'], ['smor', 50, 'g'], ['krydder', null, '', 'fersk dill'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Sett ovnen på 200 °C. Kok potetene.', 'Legg fisken i en smurt ildfast form. Krydre med salt og pepper.', 'Legg sitronskiver over fisken og stek i 12–15 minutter.', 'Del brokkolien i buketter og kok den i 4 minutter.', 'Smelt smøret og rør inn revet sitronskall og hakket dill.', 'Server fisken med poteter, brokkoli og sitronsmør.'],
+  },
 ];

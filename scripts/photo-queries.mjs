@@ -81,4 +81,12 @@ export const QUERIES = {
   'sei-tomat-paprika': { pexels: 'baked white fish tomato bell pepper rice' },
   'fylt-paprika': { pexels: 'stuffed bell peppers ground meat rice' },
   'linsebolognese': { pexels: 'lentil bolognese spaghetti' },
+  'ribbe': { pexels: 'norwegian christmas pork belly crackling sauerkraut' },
+  'pinnekjott': { pexels: 'norwegian christmas lamb ribs mashed rutabaga' },
+  'kalkunbryst': { pexels: 'roast turkey breast brussels sprouts cranberry' },
+  'medisterkaker-rodkal': { pexels: 'pork patties red cabbage potatoes gravy' },
+  'lutefisk': { pexels: 'lutefisk bacon mushy peas potatoes' },
+  'kveite-sandefjordsmor': { pexels: 'pan fried halibut butter sauce potatoes' },
+  'svinefilet-kalrot': { pexels: 'roast pork tenderloin root vegetables' },
+  'orret-ovn-brokkoli': { pexels: 'baked trout fillet broccoli lemon butter' },
 };

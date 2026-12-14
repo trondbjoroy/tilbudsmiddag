@@ -14,6 +14,7 @@ export const INGREDIENTS = {
   helkylling: { name: 'Hel kylling', w: 3, match: re('hel (land)?kylling') },
   kyllingkjottdeig: { name: 'Kyllingkjøttdeig', w: 3, match: re('kyllingkjøttdeig|kjøttdeig kylling') },
   pulledchicken: { name: 'Pulled chicken', w: 3, match: re('pulled chicken') },
+  kalkunbryst: { name: 'Kalkunbryst/-filet', w: 3, match: re('kalkunbryst|kalkunfilet'), not: re('kyllingfilet|pålegg|skivet') },
 
   // Storfe og blandet
   kjottdeig: { name: 'Kjøttdeig', w: 3, match: re(`${B}kjøttdeig`), not: re('svin|kylling') },
@@ -36,6 +37,8 @@ export const INGREDIENTS = {
   polser: { name: 'Pølser', w: 3, match: re('pølse|wiener|falukorv|bratwurst'), not: re('brød|ridderheims|pekan') },
   svinekam: { name: 'Svinekam', w: 3, match: re('svinekam') },
   svineknoke: { name: 'Svineknoke', w: 3, match: re('svineknoke') },
+  ribbe: { name: 'Ribbe', w: 3, match: re('ribbe'), not: re('ribberull|ribberist|asiatisk|medister|nystekt|nygrillet|filetribbe|spareribs') },
+  medisterkaker: { name: 'Medisterkaker', w: 3, match: re('medisterkake'), not: re('ribbe') },
 
   // Vilt
   hjort: { name: 'Hjortestek', w: 3, match: re('hjort'), not: re('pølse|salami|pålegg|skivet|burger|kjøttdeig|karbonade') },
@@ -44,6 +47,7 @@ export const INGREDIENTS = {
   farikalkjott: { name: 'Fårikålkjøtt', w: 3, match: re('fårikål'), not: re('poteter') },
   lammelar: { name: 'Lammelår/lammestek', w: 3, match: re('lammelår|lammebog|lammestek|lammeskank'), not: re('frikass') },
   lammestrimler: { name: 'Lammestrimler', w: 3, match: re('lam ?strimler') },
+  pinnekjott: { name: 'Pinnekjøtt', w: 3, match: re('pinnekjøtt|pinnesteik|pinnebog') },
 
   // Fisk og sjømat
   laks: { name: 'Laksefilet', w: 3, match: re(`${B}laks`), not: re('pålegg|poke|røkt|terninger') },
@@ -57,6 +61,8 @@ export const INGREDIENTS = {
   scampi: { name: 'Scampi', w: 3, match: re('scampi') },
   tunfisk: { name: 'Tunfisk på boks', w: 2, match: re('tunfisk'), not: re('dressing') },
   klippfisk: { name: 'Bacalaofisk/klippfisk', w: 3, match: re('bacala?o?fisk|klippfisk') },
+  lutefisk: { name: 'Lutefisk', w: 3, match: re('lutefisk'), not: re('bacon') },
+  kveite: { name: 'Kveite', w: 3, match: re('kveite') },
 
   // Vegetar-proteiner
   egg: { name: 'Egg', w: 2, match: re(`${B}(frokost|gårds)?egg${E}|egg \\d+ ?pk|egg frittgående`) },
@@ -92,6 +98,11 @@ export const INGREDIENTS = {
   sitron: { name: 'Sitron', w: 0.3, match: re(`${B}sitron(er)?${E}`), not: re('grønnsaker') },
   wokgronnsaker: { name: 'Wokgrønnsaker', w: 1, match: re('wokgrønnsaker|findus wok') },
   gresskar: { name: 'Gresskar', w: 1, match: re(`${B}gresskar${E}`) },
+  kalrot: { name: 'Kålrot', w: 1, match: re('kålrot'), not: re('stappe') },
+  rosenkal: { name: 'Rosenkål', w: 1, match: re('rosenkål') },
+  rodkal: { name: 'Rødkål', w: 0.5, match: re('rødkål') },
+  surkal: { name: 'Surkål', w: 0.5, match: re('surkål') },
+  mandelpoteter: { name: 'Mandelpoteter', w: 1, match: re('mandelpotet'), not: re('kokt|sous') },
 
   // Karbohydrater og brød
   pasta: { name: 'Pasta', w: 1, match: re('spaghetti|penne|fettuccine|tagliatelle|tortiglioni|gigli|pappardelle|rana pasta|coop pasta|makaroni'), not: re('saus|bowl|arrabbiata|salat') },
@@ -134,6 +145,7 @@ export const INGREDIENTS = {
   sennep: { name: 'Sennep', w: 0.3, match: re('sennep') },
   tzatziki: { name: 'Tzatziki', w: 0.3, match: re('tzatziki') },
   kebabsaus: { name: 'Kebabsaus', w: 0.3, match: re('kebabsaus') },
+  tyttebaer: { name: 'Tyttebær', w: 0.3, match: re('tyttebær') },
 
   // Basisvarer
   salt: { name: 'Salt', pantry: true },
