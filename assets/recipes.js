@@ -461,4 +461,44 @@ export const RECIPES = [
     ing: [['orret', 600, 'g'], ['poteter', 800, 'g'], ['brokkoli', 400, 'g'], ['sitron', 1, 'stk'], ['smor', 50, 'g'], ['krydder', null, '', 'fersk dill'], ['salt', null, ''], ['pepper', null, '']],
     steps: ['Sett ovnen på 200 °C. Kok potetene.', 'Legg fisken i en smurt ildfast form. Krydre med salt og pepper.', 'Legg sitronskiver over fisken og stek i 12–15 minutter.', 'Del brokkolien i buketter og kok den i 4 minutter.', 'Smelt smøret og rør inn revet sitronskall og hakket dill.', 'Server fisken med poteter, brokkoli og sitronsmør.'],
   },
+  {
+    id: 'andebryst-rosenkal', name: 'Andebryst med rosenkål, poteter og tyttebærsaus', cat: 'kylling', time: 45, tags: ['glutenfri', 'laktosefri'],
+    ing: [['andebryst', 600, 'g'], ['poteter', 800, 'g'], ['rosenkal', 400, 'g'], ['tyttebaer', 1, 'dl'], ['buljong', 1, 'terning', 'kyllingbuljong'], ['vann', 2, 'dl'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Tin kjøttet i kjøleskapet over natten. Sett ovnen på 180 °C og kok potetene.', 'Skjær et rutemønster i fettet med en skarp kniv. Krydre med salt og pepper.', 'Legg brystene med fettsiden ned i en kald panne. Stek på middels varme i 8–10 minutter, til fettet er sprøtt.', 'Snu dem og stek i 1 minutt. Legg dem i en ildfast form og stek i ovnen i 6–8 minutter, til kjernetemperaturen er 57 °C.', 'Del rosenkålen i to og stek den i 2 ss av andefettet i 5–6 minutter.', 'Hell av resten av fettet. Kok vann, buljong og tyttebær i panna i 5 minutter. Skjær kjøttet i skiver og server med saus, rosenkål og poteter.'],
+  },
+  {
+    id: 'juleskinke-ovn', name: 'Ovnsbakt juleskinke med sennep og rotgrønnsaker', cat: 'svin', time: 120, tags: ['helg', 'laktosefri'],
+    ing: [['juleskinke', 1.2, 'kg', 'røkt eller kokt'], ['poteter', 800, 'g'], ['rotgronnsaker', 800, 'g'], ['sennep', 3, 'ss', 'grov'], ['sukker', 2, 'ss', 'brunt'], ['vann', 2, 'dl'], ['olje', 2, 'ss'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Sett ovnen på 175 °C. Skjær av svoren, men la fettlaget være igjen.', 'Legg skinka i en langpanne med vannet og stek i 45 minutter.', 'Bland sennep og sukker, og smør det over skinka.', 'Del poteter og rotgrønnsaker i biter. Vend dem i olje og salt, og legg dem rundt skinka.', 'Stek i 40–45 minutter til, til kjernetemperaturen i skinka er 70 °C.', 'La skinka hvile i 10 minutter. Skjær den i skiver og server med grønnsakene.'],
+  },
+  {
+    id: 'kalruletter', name: 'Kålruletter med medisterdeig', cat: 'svin', time: 60, tags: ['barn'],
+    ing: [['medisterdeig', 600, 'g'], ['kal', 1, 'stk', 'hodekål'], ['poteter', 1, 'kg'], ['smor', 2, 'ss'], ['mel', 2, 'ss'], ['buljong', 1, 'terning'], ['vann', 4, 'dl'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Skjær ut stilken og legg kålhodet i kokende saltet vann. Løsne bladene etter hvert som de blir myke.', 'Skjær bort den tykke midtnerven på 12 store blader.', 'Legg en god spiseskje deig på hvert blad. Brett inn sidene og rull sammen.', 'Brun rulettene i smør i en vid kjele, med skjøten ned. Hell over vann og buljong, og la dem trekke under lokk i 25 minutter.', 'Kok potetene.', 'Løft ut rulettene. Jevn kraften med mel rørt ut i litt kaldt vann, og kok sausen i 5 minutter. Server med poteter.'],
+  },
+  {
+    id: 'kalkun-soppsaus', name: 'Kalkunfilet i soppsaus med ris', cat: 'kylling', time: 30, tags: ['barn', 'glutenfri'],
+    ing: [['kalkunbryst', 600, 'g', 'kalkunfilet'], ['champignon', 250, 'g'], ['lok', 1, 'stk'], ['flote', 3, 'dl'], ['buljong', 1, 'terning', 'kyllingbuljong'], ['ris', 4, 'dl'], ['olje', 1, 'ss'], ['krydder', 1, 'ts', 'timian'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Kok risen.', 'Skjær kjøttet i skiver på 1 cm. Krydre med salt og pepper.', 'Brun kjøttet i olje og legg det på et fat.', 'Stek skivet sopp og hakket løk i samme panne i 5 minutter.', 'Hell i fløte, buljong og timian. Kok i 3 minutter.', 'Legg kjøttet tilbake og la det trekke i 5 minutter, til det er gjennomstekt. Server med ris.'],
+  },
+  {
+    id: 'brun-lapskaus', name: 'Brun lapskaus med storfekjøtt', cat: 'storfe', time: 105, tags: ['barn', 'glutenfri', 'laktosefri'],
+    ing: [['grytekjott', 600, 'g'], ['poteter', 1, 'kg'], ['rotgronnsaker', 600, 'g'], ['lok', 1, 'stk'], ['buljong', 2, 'terninger', 'storfebuljong'], ['vann', 1, 'l'], ['olje', 2, 'ss'], ['krydder', 2, 'stk', 'laurbærblad'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Skjær kjøttet i terninger og hakk løken.', 'Brun kjøttet godt i olje i en stor kjele, litt om gangen.', 'Tilsett løk, vann, buljong og laurbærblad. Småkok under lokk i 1 time.', 'Skrell poteter og rotgrønnsaker og skjær dem i terninger.', 'Ha grønnsakene i kjelen og kok i 30 minutter. Rør godt, slik at noen av potetene moses og gjør lapskausen tykk.', 'Smak til med salt og pepper, og server.'],
+  },
+  {
+    id: 'scampi-pasta', name: 'Spaghetti med scampi, hvitløk og chili', cat: 'fisk', time: 20, tags: ['laktosefri'],
+    ing: [['scampi', 400, 'g'], ['pasta', 400, 'g', 'spaghetti'], ['tomater', 250, 'g', 'cherrytomater'], ['hvitlok', 4, 'fedd'], ['chili', 1, 'stk'], ['sitron', 1, 'stk'], ['olivenolje', 4, 'ss'], ['krydder', null, '', 'fersk persille'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Tin scampien i kaldt vann og tørk den godt. Kok pastaen.', 'Hakk hvitløk og chili. Del tomatene i to.', 'Stek scampien i halvparten av oljen i 2 minutter. Legg den til side.', 'Stek hvitløk, chili og tomater i resten av oljen i 2 minutter.', 'Vend inn pasta, scampi, litt pastavann og revet sitronskall. Smak til med sitronsaft, salt og persille.'],
+  },
+  {
+    id: 'kveite-blomkalpure', name: 'Ovnsbakt kveite med blomkålpuré og brunet smør', cat: 'fisk', time: 35, tags: ['glutenfri'],
+    ing: [['kveite', 700, 'g', 'i skiver'], ['blomkal', 1, 'stk'], ['poteter', 600, 'g'], ['flote', 1, 'dl'], ['smor', 100, 'g'], ['sitron', 0.5, 'stk'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Sett ovnen på 200 °C. Kok potetene.', 'Del blomkålen i buketter og kok den i lettsaltet vann i 10 minutter, til den er helt myk.', 'Hell av vannet. Kjør blomkålen jevn med fløte og 2 ss smør, og smak til med salt.', 'Legg fisken i en smurt ildfast form. Krydre med salt og pepper og stek i 12–15 minutter.', 'Smelt resten av smøret i en kjele og kok til det blir nøttebrunt. Press i litt sitron.', 'Server fisken på blomkålpuré med poteter og brunet smør over.'],
+  },
+  {
+    id: 'hamburgerplate', name: 'Hamburgerplate med stekt løk, brun saus og poteter', cat: 'storfe', time: 35, tags: ['barn'],
+    ing: [['burgere', 8, 'stk'], ['lok', 3, 'stk'], ['poteter', 1, 'kg'], ['erter', 300, 'g', 'frosne'], ['smor', 2, 'ss'], ['mel', 2, 'ss'], ['buljong', 1, 'terning'], ['vann', 4, 'dl'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Kok potetene.', 'Skjær løken i skiver og stek den myk og gyllen i halvparten av smøret. Legg den til side.', 'Stek burgerne i resten av smøret, 3–4 minutter på hver side.', 'Ta ut burgerne. Strø mel i panna og rør til det blir brunt.', 'Spe med vann og buljong og kok sausen i 5 minutter. Smak til med salt og pepper.', 'Kok ertene i 3 minutter. Server burgerne med løk, saus, poteter og erter.'],
+  },
 ];

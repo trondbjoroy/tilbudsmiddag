@@ -89,4 +89,12 @@ export const QUERIES = {
   'kveite-sandefjordsmor': { pexels: 'pan fried halibut butter sauce potatoes' },
   'svinefilet-kalrot': { pexels: 'roast pork tenderloin root vegetables' },
   'orret-ovn-brokkoli': { pexels: 'baked trout fillet broccoli lemon butter' },
+  'andebryst-rosenkal': { pexels: 'duck breast brussels sprouts lingonberry sauce' },
+  'juleskinke-ovn': { pexels: 'glazed christmas ham mustard root vegetables' },
+  'kalruletter': { pexels: 'cabbage rolls gravy potatoes' },
+  'kalkun-soppsaus': { pexels: 'turkey fillet mushroom cream sauce rice' },
+  'brun-lapskaus': { pexels: 'beef potato stew root vegetables' },
+  'scampi-pasta': { pexels: 'shrimp spaghetti garlic chili' },
+  'kveite-blomkalpure': { pexels: 'halibut cauliflower puree brown butter' },
+  'hamburgerplate': { pexels: 'beef patties fried onions gravy potatoes peas' },
 };

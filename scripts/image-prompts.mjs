@@ -92,4 +92,12 @@ export const PROMPTS = {
   'kveite-sandefjordsmor': 'Pan fried halibut steak with creamy butter sauce sprinkled with chives, small boiled potatoes and carrots on a plate.',
   'svinefilet-kalrot': 'Sliced roast pork tenderloin on oven roasted rutabaga, carrot, potato cubes and red onion wedges with thyme on a baking tray.',
   'orret-ovn-brokkoli': 'Oven baked pink trout fillet with lemon slices, melted lemon dill butter, boiled potatoes and green broccoli florets on a plate.',
+  'andebryst-rosenkal': 'Sliced pan seared duck breast with crispy scored skin and pink center, dark lingonberry sauce, halved pan fried brussels sprouts and boiled potatoes on a plate.',
+  'juleskinke-ovn': 'Oven baked Norwegian Christmas ham with golden mustard glaze, a few slices cut, surrounded by roasted potatoes, carrots, rutabaga and parsnip in a roasting tray.',
+  'kalruletter': 'Norwegian cabbage rolls filled with minced pork, in light brown gravy, with boiled potatoes on a plate.',
+  'kalkun-soppsaus': 'Slices of turkey fillet in creamy mushroom sauce with sliced champignons and thyme, white rice on the side.',
+  'brun-lapskaus': 'Norwegian brown lapskaus, thick beef stew with chunks of beef, potato, carrot and rutabaga in a deep bowl.',
+  'scampi-pasta': 'Spaghetti with pan fried shrimp, garlic, red chili, halved cherry tomatoes, olive oil, lemon zest and chopped parsley in a bowl.',
+  'kveite-blomkalpure': 'Oven baked white halibut steak on smooth cauliflower puree, drizzled with nutty brown butter, small boiled potatoes and a lemon wedge on a plate.',
+  'hamburgerplate': 'Norwegian hamburger plate: pan fried beef patties topped with golden fried onions, brown gravy, boiled potatoes and green peas on a plate.',
 };

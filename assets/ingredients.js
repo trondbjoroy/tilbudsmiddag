@@ -14,6 +14,7 @@ export const INGREDIENTS = {
   helkylling: { name: 'Hel kylling', w: 3, match: re('hel (land)?kylling') },
   kyllingkjottdeig: { name: 'Kyllingkjøttdeig', w: 3, match: re('kyllingkjøttdeig|kjøttdeig kylling') },
   pulledchicken: { name: 'Pulled chicken', w: 3, match: re('pulled chicken') },
+  andebryst: { name: 'Andebryst', w: 3, match: re('andebryst') },
   kalkunbryst: { name: 'Kalkunbryst/-filet', w: 3, match: re('kalkunbryst|kalkunfilet'), not: re('kyllingfilet|pålegg|skivet') },
 
   // Storfe og blandet
@@ -39,6 +40,8 @@ export const INGREDIENTS = {
   svineknoke: { name: 'Svineknoke', w: 3, match: re('svineknoke') },
   ribbe: { name: 'Ribbe', w: 3, match: re('ribbe'), not: re('ribberull|ribberist|asiatisk|medister|nystekt|nygrillet|filetribbe|spareribs') },
   medisterkaker: { name: 'Medisterkaker', w: 3, match: re('medisterkake'), not: re('ribbe') },
+  medisterdeig: { name: 'Medisterdeig', w: 3, match: re('medisterdeig') },
+  juleskinke: { name: 'Juleskinke/skinkestek', w: 3, match: re('juleskinke|skinkestek'), not: re('sylte|ribberull|sennep|skivet|roastbiff') },
 
   // Vilt
   hjort: { name: 'Hjortestek', w: 3, match: re('hjort'), not: re('pølse|salami|pålegg|skivet|burger|kjøttdeig|karbonade') },
