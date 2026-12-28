@@ -16,6 +16,8 @@ export const INGREDIENTS = {
   pulledchicken: { name: 'Pulled chicken', w: 3, match: re('pulled chicken') },
   andebryst: { name: 'Andebryst', w: 3, match: re('andebryst') },
   kalkunbryst: { name: 'Kalkunbryst/-filet', w: 3, match: re('kalkunbryst|kalkunfilet'), not: re('kyllingfilet|pålegg|skivet') },
+  helkalkun: { name: 'Hel kalkun', w: 3, match: re('hel kalkun') },
+  helland: { name: 'Hel and', w: 3, match: re(`hel and${E}`) },
 
   // Storfe og blandet
   kjottdeig: { name: 'Kjøttdeig', w: 3, match: re(`${B}kjøttdeig`), not: re('svin|kylling') },
@@ -25,6 +27,7 @@ export const INGREDIENTS = {
   kjottkaker: { name: 'Kjøttkaker', w: 3, match: re('kjøttkaker|stekte kaker') },
   biffstrimler: { name: 'Biffstrimler', w: 3, match: re('biffstrimler|storfestrimler') },
   grytekjott: { name: 'Grytekjøtt av storfe', w: 3, match: re('grytekjøtt') },
+  biff: { name: 'Biff (entrecôte, striploin o.l.)', w: 3, match: re('rib ?eye|striploin|sirloin|flank ?steak|skirt ?steak|picanha|entrec[oô]te'), not: re('pålegg|skivet|burger|pepperbiff') },
   burgere: { name: 'Hamburgere', w: 3, match: re('burger'), not: re('brød|donut|fisk|kylling|bowl|spicy') },
 
   // Svin
@@ -65,6 +68,7 @@ export const INGREDIENTS = {
   tunfisk: { name: 'Tunfisk på boks', w: 2, match: re('tunfisk'), not: re('dressing') },
   klippfisk: { name: 'Bacalaofisk/klippfisk', w: 3, match: re('bacala?o?fisk|klippfisk') },
   lutefisk: { name: 'Lutefisk', w: 3, match: re('lutefisk'), not: re('bacon') },
+  blaskjell: { name: 'Blåskjell', w: 3, match: re('blåskjell') },
   kveite: { name: 'Kveite', w: 3, match: re('kveite') },
 
   // Vegetar-proteiner
@@ -148,6 +152,7 @@ export const INGREDIENTS = {
   sennep: { name: 'Sennep', w: 0.3, match: re('sennep') },
   tzatziki: { name: 'Tzatziki', w: 0.3, match: re('tzatziki') },
   kebabsaus: { name: 'Kebabsaus', w: 0.3, match: re('kebabsaus') },
+  bearnaise: { name: 'Bearnaisesaus', w: 0.3, match: re('b[eé]arnaise') },
   tyttebaer: { name: 'Tyttebær', w: 0.3, match: re('tyttebær') },
 
   // Basisvarer

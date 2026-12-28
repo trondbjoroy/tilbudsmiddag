@@ -100,4 +100,11 @@ export const PROMPTS = {
   'scampi-pasta': 'Spaghetti with pan fried shrimp, garlic, red chili, halved cherry tomatoes, olive oil, lemon zest and chopped parsley in a bowl.',
   'kveite-blomkalpure': 'Oven baked white halibut steak on smooth cauliflower puree, drizzled with nutty brown butter, small boiled potatoes and a lemon wedge on a plate.',
   'hamburgerplate': 'Norwegian hamburger plate: pan fried beef patties topped with golden fried onions, brown gravy, boiled potatoes and green peas on a plate.',
+  'helstekt-kalkun': 'Whole roast turkey with golden brown skin on a serving platter, a few slices carved, creamy light gravy in a jug, boiled potatoes, green brussels sprouts and lingonberries in a small bowl.',
+  'helstekt-and': 'Whole roast duck with crispy dark golden skin cut into pieces on a platter, sweet braised red cabbage, boiled potatoes and dark lingonberry gravy.',
+  'blaskjell-flotesaus': 'Steamed blue mussels with open black shells in creamy garlic sauce in a large pot, chopped parsley on top, slices of rustic bread beside.',
+  'biff-bearnaise': 'Sliced pan seared beef steak with pink center, golden oven baked potato wedges, green broccoli florets and a bowl of yellow bearnaise sauce on a plate.',
+  'hons-i-karri': 'Norwegian chicken in mild creamy yellow curry sauce with tender pulled chicken pieces, served with white rice on a plate.',
+  'tynnribbe-ovn': 'Oven roasted Norwegian thin pork belly with crispy crackling cut into pieces, roasted rutabaga, carrots and potatoes in a roasting tray.',
+  'viltgryte': 'Rich venison stew with dark meat cubes, mushrooms and carrot slices in creamy brown sauce, lingonberries on top, boiled potatoes on the side.',
 };

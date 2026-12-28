@@ -501,4 +501,39 @@ export const RECIPES = [
     ing: [['burgere', 8, 'stk'], ['lok', 3, 'stk'], ['poteter', 1, 'kg'], ['erter', 300, 'g', 'frosne'], ['smor', 2, 'ss'], ['mel', 2, 'ss'], ['buljong', 1, 'terning'], ['vann', 4, 'dl'], ['salt', null, ''], ['pepper', null, '']],
     steps: ['Kok potetene.', 'Skjær løken i skiver og stek den myk og gyllen i halvparten av smøret. Legg den til side.', 'Stek burgerne i resten av smøret, 3–4 minutter på hver side.', 'Ta ut burgerne. Strø mel i panna og rør til det blir brunt.', 'Spe med vann og buljong og kok sausen i 5 minutter. Smak til med salt og pepper.', 'Kok ertene i 3 minutter. Server burgerne med løk, saus, poteter og erter.'],
   },
+  {
+    id: 'helstekt-kalkun', name: 'Helstekt kalkun med rosenkål og fløtesaus', cat: 'kylling', time: 210, tags: ['helg'],
+    ing: [['helkalkun', 4, 'kg', 'gir rester'], ['poteter', 1, 'kg'], ['rosenkal', 400, 'g'], ['tyttebaer', 1, 'dl', 'til servering'], ['smor', 50, 'g'], ['flote', 2, 'dl'], ['mel', 3, 'ss'], ['vann', 5, 'dl'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Tin kalkunen i kjøleskapet i 2–3 døgn. Sett ovnen på 160 °C.', 'Gni kalkunen med smør, salt og pepper. Legg den i en langpanne med brystet opp og hell vannet i panna.', 'Stek i cirka 40 minutter per kilo, til kjernetemperaturen i brystet er 70 °C. Øs med kraften underveis.', 'La kalkunen hvile under folie i 20 minutter. Kok potetene og rosenkålen imens.', 'Sil kraften over i en kjele. Rør mel ut i fløten og visp det inn i kraften. Kok sausen i 5 minutter og smak til med salt og pepper.', 'Skjær kalkunen i skiver og server med saus, poteter, rosenkål og tyttebær.'],
+  },
+  {
+    id: 'helstekt-and', name: 'Helstekt and med rødkål og poteter', cat: 'kylling', time: 200, tags: ['helg', 'laktosefri'],
+    ing: [['helland', 2.5, 'kg'], ['rodkal', 450, 'g'], ['poteter', 1, 'kg'], ['tyttebaer', 1, 'dl'], ['mel', 2, 'ss'], ['vann', 5, 'dl'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Tin anda i kjøleskapet i 2 døgn. Sett ovnen på 150 °C.', 'Prikk skinnet med en gaffel. Gni salt og pepper inn i anda, både inni og utenpå.', 'Legg anda på en rist over en langpanne med vannet. Stek i 2,5–3 timer, til kjernetemperaturen i låret er 75 °C.', 'Skru ovnen opp til 220 °C de siste 10 minuttene, så skinnet blir sprøtt. Kok potetene og varm rødkålen.', 'Sil kraften og skum av fettet. Kok opp kraften med tyttebær og jevn med mel rørt ut i litt kaldt vann.', 'Del anda i stykker og server med saus, rødkål og poteter.'],
+  },
+  {
+    id: 'blaskjell-flotesaus', name: 'Blåskjell i fløtesaus med hvitløk og brød', cat: 'fisk', time: 25, tags: [],
+    ing: [['blaskjell', 2, 'kg'], ['lok', 1, 'stk'], ['hvitlok', 3, 'fedd'], ['flote', 3, 'dl'], ['smor', 2, 'ss'], ['brod', 1, 'stk', 'til servering'], ['krydder', null, '', 'fersk persille'], ['pepper', null, '']],
+    steps: ['Skyll skjellene i kaldt vann. Kast skjell som er knust eller ikke lukker seg når du banker på dem.', 'Hakk løk og hvitløk. Stek dem myke i smør i en stor kjele.', 'Hell i fløten og kok opp.', 'Ha i skjellene og legg på lokket. Kok i 5 minutter og rist kjelen et par ganger.', 'Kast skjell som ikke har åpnet seg. Strø over persille og pepper, og server med brød.'],
+  },
+  {
+    id: 'biff-bearnaise', name: 'Biff med bearnaise, potetbåter og brokkoli', cat: 'storfe', time: 50, tags: ['fredag'],
+    ing: [['biff', 700, 'g'], ['poteter', 1, 'kg'], ['brokkoli', 400, 'g'], ['bearnaise', 1, 'pk'], ['olivenolje', 2, 'ss'], ['smor', 1, 'ss'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Ta kjøttet ut av kjøleskapet en time før steking. Sett ovnen på 220 °C.', 'Del potetene i båter. Vend dem i olje og salt, og stek dem i ovnen i 35–40 minutter.', 'Krydre kjøttet med salt og pepper. Stek det i smør på høy varme, 2–3 minutter på hver side, til kjernetemperaturen er 55 °C.', 'La kjøttet hvile under folie i 5 minutter.', 'Lag sausen etter anvisningen på pakken. Kok brokkolien i 4 minutter.', 'Skjær kjøttet i skiver og server med potetbåter, brokkoli og bearnaise.'],
+  },
+  {
+    id: 'hons-i-karri', name: 'Høns i karri med ris', cat: 'kylling', time: 90, tags: ['barn'],
+    ing: [['helkylling', 1, 'stk'], ['lok', 1, 'stk'], ['gulrot', 2, 'stk'], ['ris', 4, 'dl'], ['smor', 3, 'ss'], ['mel', 3, 'ss'], ['krydder', 1, 'ss', 'karri'], ['flote', 1, 'dl'], ['vann', 2, 'l'], ['salt', null, '']],
+    steps: ['Legg kyllingen i en stor kjele med løk, gulrot og 2 ts salt. Dekk med vann.', 'Småkok under lokk i 1 time, til kjøttet løsner fra beina.', 'Løft ut kyllingen og sil kraften. Kok risen.', 'Smelt smøret og rør inn karri og mel. Spe med 6 dl kraft, litt om gangen. Rør inn fløten og kok sausen i 5 minutter.', 'Plukk kjøttet fra beina og ha det i sausen. Smak til med salt og server med ris.'],
+  },
+  {
+    id: 'tynnribbe-ovn', name: 'Ovnsbakt tynnribbe med kålrot, gulrot og poteter', cat: 'svin', time: 90, tags: ['helg', 'glutenfri', 'laktosefri'],
+    ing: [['ribbe', 1.6, 'kg', 'tynnribbe'], ['kalrot', 500, 'g'], ['gulrot', 4, 'stk'], ['poteter', 800, 'g'], ['olje', 1, 'ss'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Sett ovnen på 200 °C.', 'Gni salt og pepper godt inn i ribba. Legg den i en langpanne med svoren opp og stek i 30 minutter.', 'Skjær kålrot, gulrøtter og poteter i biter. Vend dem i olje og salt.', 'Legg grønnsakene rundt ribba og stek i 40 minutter til.', 'Skru ovnen opp til 230 °C de siste 10 minuttene, så svoren blir sprø.', 'La ribba hvile i 10 minutter. Skjær den i stykker og server med grønnsakene.'],
+  },
+  {
+    id: 'viltgryte', name: 'Viltgryte med sopp og tyttebær', cat: 'storfe', time: 100, tags: ['helg', 'glutenfri'],
+    ing: [['hjort', 600, 'g', 'reinsdyr- eller hjortestek'], ['champignon', 250, 'g'], ['lok', 1, 'stk'], ['gulrot', 2, 'stk'], ['flote', 3, 'dl'], ['tyttebaer', 2, 'ss'], ['buljong', 1, 'terning', 'viltbuljong'], ['vann', 3, 'dl'], ['poteter', 1, 'kg'], ['smor', 2, 'ss'], ['krydder', 6, 'stk', 'knuste einebær'], ['salt', null, ''], ['pepper', null, '']],
+    steps: ['Skjær kjøttet i terninger.', 'Brun kjøttet i smør i en gryte, litt om gangen.', 'Tilsett hakket løk, gulrot i skiver og sopp. Stek i 3 minutter.', 'Hell i vann, buljong og einebær. Småkok under lokk i 1 time, til kjøttet er mørt. Kok potetene imens.', 'Rør inn fløte og tyttebær. Kok uten lokk i 10 minutter, til sausen tykner litt.', 'Smak til med salt og pepper, og server med poteter.'],
+  },
 ];

@@ -97,4 +97,11 @@ export const QUERIES = {
   'scampi-pasta': { pexels: 'shrimp spaghetti garlic chili' },
   'kveite-blomkalpure': { pexels: 'halibut cauliflower puree brown butter' },
   'hamburgerplate': { pexels: 'beef patties fried onions gravy potatoes peas' },
+  'helstekt-kalkun': { pexels: 'roast turkey brussels sprouts gravy' },
+  'helstekt-and': { pexels: 'roast whole duck red cabbage potatoes' },
+  'blaskjell-flotesaus': { pexels: 'mussels cream garlic sauce bread' },
+  'biff-bearnaise': { pexels: 'steak bearnaise potato wedges broccoli' },
+  'hons-i-karri': { pexels: 'chicken curry cream sauce rice' },
+  'tynnribbe-ovn': { pexels: 'roast pork belly crackling root vegetables' },
+  'viltgryte': { pexels: 'venison stew mushrooms potatoes' },
 };
